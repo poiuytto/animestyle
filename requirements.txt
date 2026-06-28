@@ -1,0 +1,10 @@
+torch>=2.2
+torchvision>=0.17
+numpy<2
+Pillow>=10.0
+diffusers>=0.30
+transformers>=4.40
+accelerate>=0.30
+scikit-learn>=1.4
+matplotlib>=3.8
+pixivpy3>=3.7

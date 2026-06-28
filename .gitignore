@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local datasets and generated assets
+data/**/images/
+data/pixiv_artist_recent_expansion*/
+web_demo/**/node_modules/
+web_demo/**/dist/
+web_demo/**/thumbs/
+
+# Large checkpoints and model files
+models/
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.safetensors
+checkpoints/*.bin
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Local credentials/configuration
+remote.txt
+*.token
+*.secret
+.env
